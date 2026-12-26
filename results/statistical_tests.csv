@@ -1,0 +1,541 @@
+section,family,model,test,n,mean_difference,ci_low,ci_high,effect_size,p_value,p_holm,p_bh,statistic,expected_if_fair,method
+Model performance,Matches vs theoretical random,historical_frequency,Exact hypergeometric convolution,106.0,-0.11677715451300365,-0.28658847526772063,0.06246812850586424,-0.1294604952030511,0.9079223832622169,1.0,0.9079223832622169,,,
+Model performance,Log loss vs uniform,historical_frequency,Paired sign-flip permutation,106.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,,,
+Model performance,Brier score vs uniform,historical_frequency,Paired sign-flip permutation,106.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,,,
+Model performance,Matches vs theoretical random,recency_frequency,Exact hypergeometric convolution,106.0,-0.022437531871494217,-0.20168281489036213,0.16624171341152466,-0.023184912629650323,0.6137656765862597,1.0,0.9079223832622169,,,
+Model performance,Log loss vs uniform,recency_frequency,Paired sign-flip permutation,106.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,,,
+Model performance,Brier score vs uniform,recency_frequency,Paired sign-flip permutation,106.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,,,
+Model performance,Matches vs historical frequency,recency_frequency,Paired sign-flip permutation,106.0,0.09433962264150944,-0.04716981132075472,0.2358490566037736,0.1279781493404065,0.11678832116788321,1.0,0.35036496350364965,,,
+Model performance,Matches vs theoretical random,bayesian_frequency,Exact hypergeometric convolution,106.0,-0.1167771545130036,-0.2960224375318715,0.062468128505864265,-0.1265322708098898,0.9079223832622169,1.0,0.9079223832622169,,,
+Model performance,Log loss vs uniform,bayesian_frequency,Paired sign-flip permutation,106.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,,,
+Model performance,Brier score vs uniform,bayesian_frequency,Paired sign-flip permutation,106.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,,,
+Model performance,Matches vs historical frequency,bayesian_frequency,Paired sign-flip permutation,106.0,0.0,-0.05660377358490566,0.05660377358490566,0.0,0.6244375562443756,1.0,0.6244375562443756,,,
+Model performance,Matches vs theoretical random,logistic_regression,Exact hypergeometric convolution,106.0,-0.10734319224885268,-0.2865884752677206,0.07190209077001522,-0.11724775670489926,0.8894184140427335,1.0,0.9079223832622169,,,
+Model performance,Log loss vs uniform,logistic_regression,Paired sign-flip permutation,106.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,,,
+Model performance,Brier score vs uniform,logistic_regression,Paired sign-flip permutation,106.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,,,
+Model performance,Matches vs historical frequency,logistic_regression,Paired sign-flip permutation,106.0,0.009433962264150943,-0.24528301886792453,0.2641509433962264,0.007107452953566879,0.4988501149885011,1.0,0.5281942393995894,,,
+Model performance,Matches vs theoretical random,markov,Exact hypergeometric convolution,106.0,-0.04130545639979611,-0.21111677715451305,0.1285058643549209,-0.045771490916743734,0.6899321193861087,1.0,0.9079223832622169,,,
+Model performance,Log loss vs uniform,markov,Paired sign-flip permutation,106.0,-3.0973376753699693e-07,-7.821393733111857e-07,1.6275973482361098e-07,-0.12349668437369916,0.8969103089691031,1.0,1.0,,,
+Model performance,Brier score vs uniform,markov,Paired sign-flip permutation,106.0,-9.502569862326946e-08,-2.3995800843413653e-07,4.993291920696778e-08,-0.1234984190609822,0.8969103089691031,1.0,1.0,,,
+Model performance,Matches vs historical frequency,markov,Paired sign-flip permutation,106.0,0.07547169811320754,-0.10377358490566038,0.2641509433962264,0.07836239590844606,0.24067593240675933,1.0,0.3757470406805473,,,
+Model performance,Matches vs theoretical random,random_forest,Exact hypergeometric convolution,106.0,-0.050739418663947065,-0.2488526262111168,0.14737378888322278,-0.04889608078148265,0.7254621467364943,1.0,0.9079223832622169,,,
+Model performance,Log loss vs uniform,random_forest,Paired sign-flip permutation,106.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,,,
+Model performance,Brier score vs uniform,random_forest,Paired sign-flip permutation,106.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,,,
+Model performance,Matches vs historical frequency,random_forest,Paired sign-flip permutation,106.0,0.0660377358490566,-0.18867924528301888,0.32075471698113206,0.04928192694787412,0.32956704329567044,1.0,0.41311868813118685,,,
+Model performance,Matches vs theoretical random,extra_trees,Exact hypergeometric convolution,106.0,0.005864354920958612,-0.16394696583375837,0.18510963793982657,0.006216423433784272,0.4922282407982783,1.0,0.9079223832622169,,,
+Model performance,Log loss vs uniform,extra_trees,Paired sign-flip permutation,106.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,,,
+Model performance,Brier score vs uniform,extra_trees,Paired sign-flip permutation,106.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,,,
+Model performance,Matches vs historical frequency,extra_trees,Paired sign-flip permutation,106.0,0.12264150943396226,-0.09457547169811112,0.3490566037735849,0.10350827147697397,0.16868313168683133,1.0,0.3757470406805473,,,
+Model performance,Matches vs theoretical random,xgboost,Exact hypergeometric convolution,106.0,0.06246812850586426,-0.13564507904130557,0.270015298317185,0.05768340761784676,0.26342800869485183,1.0,0.9079223832622169,,,
+Model performance,Log loss vs uniform,xgboost,Paired sign-flip permutation,106.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,,,
+Model performance,Brier score vs uniform,xgboost,Paired sign-flip permutation,106.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,,,
+Model performance,Matches vs historical frequency,xgboost,Paired sign-flip permutation,106.0,0.1792452830188679,-0.0660377358490566,0.4339622641509434,0.1386076272661737,0.0893910608939106,1.0,0.35036496350364965,,,
+Model performance,Matches vs theoretical random,lightgbm,Exact hypergeometric convolution,106.0,-0.0035696073431922774,-0.1922488526262112,0.18510963793982654,-0.003602447707134679,0.5331716595666027,1.0,0.9079223832622169,,,
+Model performance,Log loss vs uniform,lightgbm,Paired sign-flip permutation,106.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,,,
+Model performance,Brier score vs uniform,lightgbm,Paired sign-flip permutation,106.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,,,
+Model performance,Matches vs historical frequency,lightgbm,Paired sign-flip permutation,106.0,0.11320754716981132,-0.14150943396226415,0.3584905660377358,0.08583616115409405,0.21137886211378862,1.0,0.3757470406805473,,,
+Model performance,Matches vs theoretical random,svm,Exact hypergeometric convolution,106.0,-0.03187149413564517,-0.21111677715451307,0.14737378888322278,-0.03334347675793606,0.6525912209352421,1.0,0.9079223832622169,,,
+Model performance,Log loss vs uniform,svm,Paired sign-flip permutation,106.0,-4.308893508813097e-06,-3.8624228631576136e-05,2.8303694182301397e-05,-0.02432650997845525,0.5993400659934006,1.0,1.0,,,
+Model performance,Brier score vs uniform,svm,Paired sign-flip permutation,106.0,-1.3218738246218201e-06,-1.1833538636374713e-05,8.689623922206783e-06,-0.024317591417221243,0.5997400259974003,1.0,1.0,,,
+Model performance,Matches vs historical frequency,svm,Paired sign-flip permutation,106.0,0.08490566037735849,-0.16037735849056603,0.33962264150943394,0.06553663914910499,0.2713728627137286,1.0,0.3757470406805473,,,
+Model performance,Matches vs theoretical random,mlp,Exact hypergeometric convolution,106.0,0.10020397756246806,-0.08847526772055081,0.2888832228454869,0.10171864356946136,0.149419956686121,1.0,0.9079223832622169,,,
+Model performance,Log loss vs uniform,mlp,Paired sign-flip permutation,106.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,,,
+Model performance,Brier score vs uniform,mlp,Paired sign-flip permutation,106.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,,,
+Model performance,Matches vs historical frequency,mlp,Paired sign-flip permutation,106.0,0.2169811320754717,-0.02830188679245283,0.4528301886792453,0.17256401463391516,0.045795420457954206,0.8135186481351865,0.35036496350364965,,,
+Model performance,Matches vs theoretical random,lstm,Exact hypergeometric convolution,106.0,-0.03187149413564515,-0.21111677715451302,0.14737378888322278,-0.03443778491993896,0.6525912209352421,1.0,0.9079223832622169,,,
+Model performance,Log loss vs uniform,lstm,Paired sign-flip permutation,106.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,,,
+Model performance,Brier score vs uniform,lstm,Paired sign-flip permutation,106.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,,,
+Model performance,Matches vs historical frequency,lstm,Paired sign-flip permutation,106.0,0.08490566037735849,-0.1509433962264151,0.330188679245283,0.06788867205730734,0.25837416258374163,1.0,0.3757470406805473,,,
+Model performance,Matches vs theoretical random,gru,Exact hypergeometric convolution,106.0,-0.05073941866394703,-0.2394186639469659,0.13793982661907184,-0.0507234703942889,0.7254621467364943,1.0,0.9079223832622169,,,
+Model performance,Log loss vs uniform,gru,Paired sign-flip permutation,106.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,,,
+Model performance,Brier score vs uniform,gru,Paired sign-flip permutation,106.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,,,
+Model performance,Matches vs historical frequency,gru,Paired sign-flip permutation,106.0,0.0660377358490566,-0.20754716981132076,0.3490566037735849,0.045774499525171326,0.34426557344265574,1.0,0.41311868813118685,,,
+Model performance,Matches vs theoretical random,transformer,Exact hypergeometric convolution,106.0,0.04360020397756236,-0.1450790413054565,0.24171341152473222,0.042472283387770385,0.33398479786708596,1.0,0.9079223832622169,,,
+Model performance,Log loss vs uniform,transformer,Paired sign-flip permutation,106.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,,,
+Model performance,Brier score vs uniform,transformer,Paired sign-flip permutation,106.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,,,
+Model performance,Matches vs historical frequency,transformer,Paired sign-flip permutation,106.0,0.16037735849056603,-0.07547169811320754,0.39622641509433965,0.1290071527808276,0.10768923107689231,1.0,0.35036496350364965,,,
+Model performance,Matches vs theoretical random,equal_weight,Exact hypergeometric convolution,106.0,-0.04130545639979612,-0.22998470168281493,0.14737378888322275,-0.041601798668841415,0.6899321193861087,1.0,0.9079223832622169,,,
+Model performance,Log loss vs uniform,equal_weight,Paired sign-flip permutation,106.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,,,
+Model performance,Brier score vs uniform,equal_weight,Paired sign-flip permutation,106.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,,,
+Model performance,Matches vs historical frequency,equal_weight,Paired sign-flip permutation,106.0,0.07547169811320754,-0.09433962264150944,0.2549528301886758,0.08002286694344256,0.23817618238176183,1.0,0.3757470406805473,,,
+Model performance,Matches vs theoretical random,performance_weighted,Exact hypergeometric convolution,106.0,0.04360020397756236,-0.1356450790413055,0.2228454869964303,0.04692421397773766,0.33398479786708596,1.0,0.9079223832622169,,,
+Model performance,Log loss vs uniform,performance_weighted,Paired sign-flip permutation,106.0,-7.301324650731788e-06,-5.020070087460566e-05,3.342432810368399e-05,-0.032965423876579164,0.6323367663233677,1.0,1.0,,,
+Model performance,Brier score vs uniform,performance_weighted,Paired sign-flip permutation,106.0,-2.2397906777267e-06,-1.541188238134722e-05,1.0262084008652652e-05,-0.0329443920684084,0.6321367863213678,1.0,1.0,,,
+Model performance,Matches vs historical frequency,performance_weighted,Paired sign-flip permutation,106.0,0.16037735849056603,-0.05660377358490566,0.3867924528301887,0.1349602306178481,0.09349065093490651,1.0,0.35036496350364965,,,
+Model performance,Matches vs theoretical random,rank_aggregation,Exact hypergeometric convolution,106.0,0.062468128505864265,-0.11677715451300368,0.24171341152473225,0.06562482010895865,0.26342800869485183,1.0,0.9079223832622169,,,
+Model performance,Log loss vs uniform,rank_aggregation,Paired sign-flip permutation,106.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,,,
+Model performance,Brier score vs uniform,rank_aggregation,Paired sign-flip permutation,106.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,,,
+Model performance,Matches vs historical frequency,rank_aggregation,Paired sign-flip permutation,106.0,0.1792452830188679,-0.009433962264150943,0.37735849056603776,0.1754479601223171,0.0451954804519548,0.8135186481351865,0.35036496350364965,,,
+Model performance,Matches vs theoretical random,stacking,Exact hypergeometric convolution,106.0,-0.10734319224885268,-0.2771545130035697,0.07190209077001522,-0.11593782287077554,0.8894184140427335,1.0,0.9079223832622169,,,
+Model performance,Log loss vs uniform,stacking,Paired sign-flip permutation,106.0,-0.000377029839606244,-0.0013601415153288,0.0006373124352905036,-0.07307647753532687,0.7691230876912308,1.0,1.0,,,
+Model performance,Brier score vs uniform,stacking,Paired sign-flip permutation,106.0,-0.00011471445480071311,-0.00041862354072615593,0.00019722540869920112,-0.07211769982076023,0.7657234276572342,1.0,1.0,,,
+Model performance,Matches vs historical frequency,stacking,Paired sign-flip permutation,106.0,0.009433962264150943,-0.1983490566037715,0.22641509433962265,0.008382592742490928,0.49875012498750126,1.0,0.5281942393995894,,,
+Model performance,Matches vs theoretical random,diversity_aware,Exact hypergeometric convolution,106.0,-0.013003569607343262,-0.1922488526262112,0.1662417134115247,-0.013690574894117263,0.5738250606021916,1.0,0.9079223832622169,,,
+Model performance,Log loss vs uniform,diversity_aware,Paired sign-flip permutation,106.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,,,
+Model performance,Brier score vs uniform,diversity_aware,Paired sign-flip permutation,106.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,,,
+Model performance,Matches vs historical frequency,diversity_aware,Paired sign-flip permutation,106.0,0.10377358490566038,-0.1320754716981132,0.33962264150943394,0.08256816161200803,0.21807819218078192,1.0,0.3757470406805473,,,
+Dataset randomness,Whole history,,Number frequencies (chi-squared),,,,,,0.5800839832033593,1.0,0.9397278439049032,33.87322235107422,36.23405456542969,"5,000 simulated fair histories"
+Dataset randomness,Whole history,,Largest number count,,,,,,0.5080983803239352,1.0,0.9397278439049032,157.0,157.09620666503906,"5,000 simulated fair histories"
+Dataset randomness,Whole history,,Smallest number count,,,,,,0.4387122575484903,1.0,0.9397278439049032,116.0,111.98179626464844,"5,000 simulated fair histories"
+Dataset randomness,Whole history,,Pair co-occurrence spread,,,,,,0.8158368326334733,1.0,0.9397278439049032,598.7094116210938,645.8834838867188,"5,000 simulated fair histories"
+Dataset randomness,Whole history,,Largest pair count,,,,,,0.5726854629074185,1.0,0.9397278439049032,38.0,38.097999572753906,"5,000 simulated fair histories"
+Dataset randomness,Whole history,,Largest triplet count,,,,,,0.2053589282143571,1.0,0.9397278439049032,13.0,11.8338,"5,000 simulated fair histories"
+Dataset randomness,Whole history,,First half vs second half drift,,,,,,0.6224755048990201,1.0,0.9397278439049032,20.62727928161621,22.681987762451172,"5,000 simulated fair histories"
+Dataset randomness,Whole history,,"Autocorrelation, lags 1-10 (sum of squares)",,,,,,0.8502299540091982,1.0,0.9397278439049032,338.40717832497364,366.5665890073067,"5,000 simulated fair histories"
+Dataset randomness,Whole history,,Runs tests (sum of squared z),,,,,,0.933013397320536,1.0,0.9586082783443312,24.978407067715978,36.97894976553109,"5,000 simulated fair histories"
+Dataset randomness,Whole history,,Draw-to-draw transitions,,,,,,0.7310537892421516,1.0,0.9397278439049032,31765.69140625,33532.0703125,"5,000 simulated fair histories"
+Dataset randomness,Whole history,,Mean overlap with previous draw,,,,,,0.6466706658668266,1.0,0.9397278439049032,1.3418079614639282,1.3242570161819458,"5,000 simulated fair histories"
+Dataset randomness,Whole history,,Mean sum of numbers,,,,,,0.6070785842831433,1.0,0.9397278439049032,133.47954866008462,132.98794330042313,"5,000 simulated fair histories"
+Dataset randomness,Whole history,,Variance of sum of numbers,,,,,,0.9586082783443312,1.0,0.9586082783443312,664.7319512772514,663.2958283547617,"5,000 simulated fair histories"
+Dataset randomness,Whole history,,Mean count of odd numbers,,,,,,0.8482303539292142,1.0,0.9397278439049032,3.5867418899858956,3.595834414668547,"5,000 simulated fair histories"
+Dataset randomness,Whole history,,Mean count of low numbers (1-18),,,,,,0.7478504299140172,1.0,0.9397278439049032,3.4217207334273625,3.406301833568406,"5,000 simulated fair histories"
+Dataset randomness,Whole history,,Mean count of consecutive pairs,,,,,,0.7470505898820236,1.0,0.9397278439049032,1.146685472496474,1.1357317348377998,"5,000 simulated fair histories"
+Dataset randomness,Whole history,,Mean range,,,,,,0.2287542491501699,1.0,0.9397278439049032,28.277856135401976,28.499757968970375,"5,000 simulated fair histories"
+Dataset randomness,Whole history,,Mean standard deviation,,,,,,0.4395120975804839,1.0,0.9397278439049032,9.784939196556325,9.840482267974798,"5,000 simulated fair histories"
+Dataset randomness,Whole history,,Distribution of overlap with previous draw,,,,,,0.5796515868709795,1.0,0.9397278439049032,2.870932618348377,4.0,Chi-squared against hypergeometric
+Dataset randomness,Whole history,,Bonus number frequencies (chi-squared),,,,,,0.5288257291985432,1.0,0.9397278439049032,34.732057223453545,36.0,"Chi-squared, without-replacement scaling"
+Dataset randomness,Whole history,,Numbers differ between ball sets,,,,,,0.0204897551224387,0.4302848575712144,0.4302848575712144,59.58757670041577,51.23483217693548,"2,000 permutations"
+Dataset randomness,Frequency of each number,,Number 1,,,,,,0.8856270861088004,1.0,1.0,132.0,134.13513513513513,Exact binomial
+Dataset randomness,Frequency of each number,,Number 2,,,,,,0.1250827005281106,1.0,0.7713433199233491,118.0,134.13513513513513,Exact binomial
+Dataset randomness,Frequency of each number,,Number 3,,,,,,0.4719508758836992,1.0,0.9291438108395124,126.0,134.13513513513513,Exact binomial
+Dataset randomness,Frequency of each number,,Number 4,,,,,,0.5652039228266102,1.0,0.9958354830754562,140.0,134.13513513513513,Exact binomial
+Dataset randomness,Frequency of each number,,Number 5,,,,,,0.1505250162006783,1.0,0.7956322284892998,119.0,134.13513513513513,Exact binomial
+Dataset randomness,Frequency of each number,,Number 6,,,,,,0.9617590729067608,1.0,1.0,133.0,134.13513513513513,Exact binomial
+Dataset randomness,Frequency of each number,,Number 7,,,,,,0.9236319580965308,1.0,1.0,135.0,134.13513513513513,Exact binomial
+Dataset randomness,Frequency of each number,,Number 8,,,,,,0.7014001315642268,1.0,1.0,138.0,134.13513513513513,Exact binomial
+Dataset randomness,Frequency of each number,,Number 9,,,,,,0.06134978362713,1.0,0.7713433199233491,154.0,134.13513513513513,Exact binomial
+Dataset randomness,Frequency of each number,,Number 10,,,,,,1.0,1.0,1.0,134.0,134.13513513513513,Exact binomial
+Dataset randomness,Frequency of each number,,Number 11,,,,,,0.8479625186186283,1.0,1.0,136.0,134.13513513513513,Exact binomial
+Dataset randomness,Frequency of each number,,Number 12,,,,,,0.4719508758836992,1.0,0.9291438108395124,126.0,134.13513513513513,Exact binomial
+Dataset randomness,Frequency of each number,,Number 13,,,,,,0.1952870330288354,1.0,0.8527936882156639,148.0,134.13513513513513,Exact binomial
+Dataset randomness,Frequency of each number,,Number 14,,,,,,0.8479625186186283,1.0,1.0,136.0,134.13513513513513,Exact binomial
+Dataset randomness,Frequency of each number,,Number 15,,,,,,0.0308785203074545,1.0,0.7713433199233491,157.0,134.13513513513513,Exact binomial
+Dataset randomness,Frequency of each number,,Number 16,,,,,,0.2304847805988281,1.0,0.8527936882156639,121.0,134.13513513513513,Exact binomial
+Dataset randomness,Frequency of each number,,Number 17,,,,,,0.6317376386950717,1.0,1.0,139.0,134.13513513513513,Exact binomial
+Dataset randomness,Frequency of each number,,Number 18,,,,,,1.0,1.0,1.0,134.0,134.13513513513513,Exact binomial
+Dataset randomness,Frequency of each number,,Number 19,,,,,,0.2699697109103003,1.0,0.8932853636754879,122.0,134.13513513513513,Exact binomial
+Dataset randomness,Frequency of each number,,Number 20,,,,,,0.313857019669766,1.0,0.8932853636754879,123.0,134.13513513513513,Exact binomial
+Dataset randomness,Frequency of each number,,Number 21,,,,,,0.7736711856698731,1.0,1.0,137.0,134.13513513513513,Exact binomial
+Dataset randomness,Frequency of each number,,Number 22,,,,,,0.5022398977510878,1.0,0.9291438108395124,141.0,134.13513513513513,Exact binomial
+Dataset randomness,Frequency of each number,,Number 23,,,,,,1.0,1.0,1.0,134.0,134.13513513513513,Exact binomial
+Dataset randomness,Frequency of each number,,Number 24,,,,,,0.6660742009850289,1.0,1.0,129.0,134.13513513513513,Exact binomial
+Dataset randomness,Frequency of each number,,Number 25,,,,,,0.0843293244359627,1.0,0.7713433199233491,116.0,134.13513513513513,Exact binomial
+Dataset randomness,Frequency of each number,,Number 26,,,,,,0.5022398977510878,1.0,0.9291438108395124,141.0,134.13513513513513,Exact binomial
+Dataset randomness,Frequency of each number,,Number 27,,,,,,0.8105351716464047,1.0,1.0,131.0,134.13513513513513,Exact binomial
+Dataset randomness,Frequency of each number,,Number 28,,,,,,1.0,1.0,1.0,134.0,134.13513513513513,Exact binomial
+Dataset randomness,Frequency of each number,,Number 29,,,,,,0.5022398977510878,1.0,0.9291438108395124,141.0,134.13513513513513,Exact binomial
+Dataset randomness,Frequency of each number,,Number 30,,,,,,0.291778612227728,1.0,0.8932853636754879,145.0,134.13513513513513,Exact binomial
+Dataset randomness,Frequency of each number,,Number 31,,,,,,0.6317376386950717,1.0,1.0,139.0,134.13513513513513,Exact binomial
+Dataset randomness,Frequency of each number,,Number 32,,,,,,0.7736711856698731,1.0,1.0,137.0,134.13513513513513,Exact binomial
+Dataset randomness,Frequency of each number,,Number 33,,,,,,0.1250827005281106,1.0,0.7713433199233491,118.0,134.13513513513513,Exact binomial
+Dataset randomness,Frequency of each number,,Number 34,,,,,,0.2128543188054075,1.0,0.8527936882156639,147.0,134.13513513513513,Exact binomial
+Dataset randomness,Frequency of each number,,Number 35,,,,,,0.4431992647804774,1.0,0.9291438108395124,142.0,134.13513513513513,Exact binomial
+Dataset randomness,Frequency of each number,,Number 36,,,,,,0.3883441172092577,1.0,0.9291438108395124,143.0,134.13513513513513,Exact binomial
+Dataset randomness,Frequency of each number,,Number 37,,,,,,0.1031172448564739,1.0,0.7713433199233491,117.0,134.13513513513513,Exact binomial
+Dataset randomness,Runs test of each number,,Number 1,,,,,,0.8863930965216058,1.0,0.9985140435128856,0.1428696904028366,0.0,Wald-Wolfowitz z
+Dataset randomness,Runs test of each number,,Number 2,,,,,,0.295031498387274,1.0,0.9985140435128856,-1.0471476218207103,0.0,Wald-Wolfowitz z
+Dataset randomness,Runs test of each number,,Number 3,,,,,,0.8756414975584222,1.0,0.9985140435128856,-0.1564967287455551,0.0,Wald-Wolfowitz z
+Dataset randomness,Runs test of each number,,Number 4,,,,,,0.4257910384045213,1.0,0.9985140435128856,-0.7964146973223901,0.0,Wald-Wolfowitz z
+Dataset randomness,Runs test of each number,,Number 5,,,,,,0.9942402089321468,1.0,0.9985140435128856,-0.0072188902717552,0.0,Wald-Wolfowitz z
+Dataset randomness,Runs test of each number,,Number 6,,,,,,0.911710312001474,1.0,0.9985140435128856,0.1108815050302494,0.0,Wald-Wolfowitz z
+Dataset randomness,Runs test of each number,,Number 7,,,,,,0.3048313381356918,1.0,0.9985140435128856,1.026127820884469,0.0,Wald-Wolfowitz z
+Dataset randomness,Runs test of each number,,Number 8,,,,,,0.0508039406557234,1.0,0.9985140435128856,-1.9531321299061313,0.0,Wald-Wolfowitz z
+Dataset randomness,Runs test of each number,,Number 9,,,,,,0.3142241023651914,1.0,0.9985140435128856,-1.0063981101532882,0.0,Wald-Wolfowitz z
+Dataset randomness,Runs test of each number,,Number 10,,,,,,0.6541015217079524,1.0,0.9985140435128856,0.4480716026111835,0.0,Wald-Wolfowitz z
+Dataset randomness,Runs test of each number,,Number 11,,,,,,0.6125094253205585,1.0,0.9985140435128856,0.5064946773062675,0.0,Wald-Wolfowitz z
+Dataset randomness,Runs test of each number,,Number 12,,,,,,0.9195963390098246,1.0,0.9985140435128856,0.1009422055481785,0.0,Wald-Wolfowitz z
+Dataset randomness,Runs test of each number,,Number 13,,,,,,0.1795548845002563,1.0,0.9985140435128856,1.3421268034181577,0.0,Wald-Wolfowitz z
+Dataset randomness,Runs test of each number,,Number 14,,,,,,0.1099612897430187,1.0,0.9985140435128856,1.598367155647919,0.0,Wald-Wolfowitz z
+Dataset randomness,Runs test of each number,,Number 15,,,,,,0.6260244964075135,1.0,0.9985140435128856,-0.4873299925219245,0.0,Wald-Wolfowitz z
+Dataset randomness,Runs test of each number,,Number 16,,,,,,0.1550054968052936,1.0,0.9985140435128856,-1.4220714951625866,0.0,Wald-Wolfowitz z
+Dataset randomness,Runs test of each number,,Number 17,,,,,,0.6760377572810137,1.0,0.9985140435128856,0.4178760319742979,0.0,Wald-Wolfowitz z
+Dataset randomness,Runs test of each number,,Number 18,,,,,,0.3672261558178715,1.0,0.9985140435128856,-0.9016813633079392,0.0,Wald-Wolfowitz z
+Dataset randomness,Runs test of each number,,Number 19,,,,,,0.9985140435128856,1.0,0.9985140435128856,-0.0018623713493187,0.0,Wald-Wolfowitz z
+Dataset randomness,Runs test of each number,,Number 20,,,,,,0.4849751362671466,1.0,0.9985140435128856,-0.6983231316826881,0.0,Wald-Wolfowitz z
+Dataset randomness,Runs test of each number,,Number 21,,,,,,0.1152586412124584,1.0,0.9985140435128856,-1.574990483430354,0.0,Wald-Wolfowitz z
+Dataset randomness,Runs test of each number,,Number 22,,,,,,0.8058865729292184,1.0,0.9985140435128856,0.2457360382351794,0.0,Wald-Wolfowitz z
+Dataset randomness,Runs test of each number,,Number 23,,,,,,0.8393992479228982,1.0,0.9985140435128856,0.2026619724440702,0.0,Wald-Wolfowitz z
+Dataset randomness,Runs test of each number,,Number 24,,,,,,0.9052254726552208,1.0,0.9985140435128856,0.1190629637020663,0.0,Wald-Wolfowitz z
+Dataset randomness,Runs test of each number,,Number 25,,,,,,0.4061418646075073,1.0,0.9985140435128856,-0.8307022329590718,0.0,Wald-Wolfowitz z
+Dataset randomness,Runs test of each number,,Number 26,,,,,,0.3499621645581516,1.0,0.9985140435128856,-0.934662682013748,0.0,Wald-Wolfowitz z
+Dataset randomness,Runs test of each number,,Number 27,,,,,,0.959266117048067,1.0,0.9985140435128856,0.0510745482770707,0.0,Wald-Wolfowitz z
+Dataset randomness,Runs test of each number,,Number 28,,,,,,0.5116493015764365,1.0,0.9985140435128856,-0.656271733140826,0.0,Wald-Wolfowitz z
+Dataset randomness,Runs test of each number,,Number 29,,,,,,0.5486024387362634,1.0,0.9985140435128856,0.5998556543098577,0.0,Wald-Wolfowitz z
+Dataset randomness,Runs test of each number,,Number 30,,,,,,0.9363267151477525,1.0,0.9985140435128856,-0.0798875206960681,0.0,Wald-Wolfowitz z
+Dataset randomness,Runs test of each number,,Number 31,,,,,,0.4378439890876155,1.0,0.9985140435128856,0.7758391089011328,0.0,Wald-Wolfowitz z
+Dataset randomness,Runs test of each number,,Number 32,,,,,,0.5419615850168826,1.0,0.9985140435128856,-0.6098493833853049,0.0,Wald-Wolfowitz z
+Dataset randomness,Runs test of each number,,Number 33,,,,,,0.8153512245700402,1.0,0.9985140435128856,-0.2335282641539884,0.0,Wald-Wolfowitz z
+Dataset randomness,Runs test of each number,,Number 34,,,,,,0.6507729272404607,1.0,0.9985140435128856,0.4526886865839004,0.0,Wald-Wolfowitz z
+Dataset randomness,Runs test of each number,,Number 35,,,,,,0.8953874072361715,1.0,0.9985140435128856,-0.1314903659852678,0.0,Wald-Wolfowitz z
+Dataset randomness,Runs test of each number,,Number 36,,,,,,0.5067643815189469,1.0,0.9985140435128856,0.6638842749209164,0.0,Wald-Wolfowitz z
+Dataset randomness,Runs test of each number,,Number 37,,,,,,0.1472545464339109,1.0,0.9985140435128856,1.4492974015684372,0.0,Wald-Wolfowitz z
+Dataset randomness,Autocorrelation of each number and lag,,"Number 1, lag 1",,,,,,0.8797950281210952,1.0,0.9926185482854676,-0.1512290590219765,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 2, lag 1",,,,,,0.3434236418847328,1.0,0.9849005237854084,0.9474222810513988,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 3, lag 1",,,,,,0.8822542369779777,1.0,0.9926185482854676,0.1481121803017716,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 4, lag 1",,,,,,0.4318902287190577,1.0,0.9849005237854084,0.7859611825800629,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 5, lag 1",,,,,,0.9997055123735036,1.0,0.9997055123735036,-0.0003690855139323,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 6, lag 1",,,,,,0.8443264960582033,1.0,0.9926185482854676,-0.1963624354056317,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 7, lag 1",,,,,,0.2675346135984134,1.0,0.9849005237854084,-1.1087579534429726,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 8, lag 1",,,,,,0.052254278842914,1.0,0.9849005237854084,1.9410329664466224,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 9, lag 1",,,,,,0.3199323228262133,1.0,0.9849005237854084,0.9945969678553164,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 10, lag 1",,,,,,0.5945126293259348,1.0,0.9849005237854084,-0.5323080909881598,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 11, lag 1",,,,,,0.6068242881194043,1.0,0.9849005237854084,-0.5146118423342966,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 12, lag 1",,,,,,0.7836700763923593,1.0,0.9926185482854676,-0.2745394690853462,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 13, lag 1",,,,,,0.1769801325509348,1.0,0.9849005237854084,-1.3501117729298793,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 14, lag 1",,,,,,0.0930690768586084,1.0,0.9849005237854084,-1.6794258601959646,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 15, lag 1",,,,,,0.6340786791519226,1.0,0.9849005237854084,0.4759939625403859,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 16, lag 1",,,,,,0.1580096251898308,1.0,0.9849005237854084,1.411797396824342,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 17, lag 1",,,,,,0.6179086479165269,1.0,0.9849005237854084,-0.4988165206969618,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 18, lag 1",,,,,,0.3726676122398219,1.0,0.9849005237854084,0.8914876535273702,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 19, lag 1",,,,,,0.9952554917312932,1.0,0.999320282746624,-0.0059463943312876,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 20, lag 1",,,,,,0.4906894588958811,1.0,0.9849005237854084,0.6892126475409461,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 21, lag 1",,,,,,0.1179260177426016,1.0,0.9849005237854084,1.563538371077642,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 22, lag 1",,,,,,0.7989644723341522,1.0,0.9926185482854676,-0.2546874989259893,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 23, lag 1",,,,,,0.7738896560142963,1.0,0.9926185482854676,-0.2872908135945914,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 24, lag 1",,,,,,0.8987683762555245,1.0,0.9926185482854676,-0.1272173466942114,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 25, lag 1",,,,,,0.4111922200421039,1.0,0.9849005237854084,0.8217973889443366,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 26, lag 1",,,,,,0.3555241415925048,1.0,0.9849005237854084,0.9239273511872902,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 27, lag 1",,,,,,0.9525517963990916,1.0,0.9926185482854676,-0.0595025978014425,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 28, lag 1",,,,,,0.6212574936838849,1.0,0.9849005237854084,0.4940689384320051,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 29, lag 1",,,,,,0.4969764159786287,1.0,0.9849005237854084,-0.6792548229301192,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 30, lag 1",,,,,,0.9441020007140616,1.0,0.9926185482854676,0.0701151596855506,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 31, lag 1",,,,,,0.4331537654969376,1.0,0.9849005237854084,-0.7838063189660195,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 32, lag 1",,,,,,0.548570905693025,1.0,0.9849005237854084,0.5999029658826631,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 33, lag 1",,,,,,0.8923742319818491,1.0,0.9926185482854676,0.1353005730941276,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 34, lag 1",,,,,,0.5969877274189409,1.0,0.9849005237854084,-0.5287372579334468,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 35, lag 1",,,,,,0.9029879647452842,1.0,0.9926185482854676,0.1218876901824551,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 36, lag 1",,,,,,0.5013386703351767,1.0,0.9849005237854084,-0.672384935958237,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 37, lag 1",,,,,,0.1459389050407749,1.0,0.9849005237854084,-1.4540266957542811,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 1, lag 2",,,,,,0.8730223348951418,1.0,0.9926185482854676,-0.1598206778379988,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 2, lag 2",,,,,,0.922050709106408,1.0,0.9926185482854676,-0.097850874582189,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 3, lag 2",,,,,,0.906857827142996,1.0,0.9926185482854676,-0.1170028094661895,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 4, lag 2",,,,,,0.2630569487909496,1.0,0.9849005237854084,-1.1191950217415516,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 5, lag 2",,,,,,0.2785895148607297,1.0,0.9849005237854084,-1.0834933186851303,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 6, lag 2",,,,,,0.593162603476401,1.0,0.9849005237854084,0.5342586398099786,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 7, lag 2",,,,,,0.5284730101514037,1.0,0.9849005237854084,-0.6303386967077871,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 8, lag 2",,,,,,0.3456668987936842,1.0,0.9849005237854084,-0.9430273791289284,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 9, lag 2",,,,,,0.9424066555255632,1.0,0.9926185482854676,-0.0722453497890756,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 10, lag 2",,,,,,0.5884660742084438,1.0,0.9849005237854084,-0.541060222524619,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 11, lag 2",,,,,,0.6006085359470177,1.0,0.9849005237854084,-0.5235256070988393,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 12, lag 2",,,,,,0.8126694505420579,1.0,0.9926185482854676,-0.2369836807759119,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 13, lag 2",,,,,,0.9966194171175792,1.0,0.999320282746624,0.0042369449956003,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 14, lag 2",,,,,,0.6227399841258581,1.0,0.9849005237854084,0.4919708027236567,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 15, lag 2",,,,,,0.181334206485248,1.0,0.9849005237854084,1.336658278365426,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 16, lag 2",,,,,,0.6503127645091624,1.0,0.9849005237854084,-0.4533277347163845,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 17, lag 2",,,,,,0.0096085045944861,1.0,0.6124979633239852,2.5896088297428133,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 18, lag 2",,,,,,0.8825924041239811,1.0,0.9926185482854676,0.1476836898101922,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 19, lag 2",,,,,,0.1829157915536007,1.0,0.9849005237854084,-1.3318308089579003,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 20, lag 2",,,,,,0.8391890478591468,1.0,0.9926185482854676,0.2029308925452331,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 21, lag 2",,,,,,0.4055123529002264,1.0,0.9849005237854084,0.8318168119394659,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 22, lag 2",,,,,,0.1491260871481328,1.0,0.9849005237854084,-1.4426251767710014,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 23, lag 2",,,,,,0.1428156576577146,1.0,0.9849005237854084,1.4653859164698255,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 24, lag 2",,,,,,0.9285561648205256,1.0,0.9926185482854676,-0.0896615583847779,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 25, lag 2",,,,,,0.1672433223742766,1.0,0.9849005237854084,-1.3811159167614449,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 26, lag 2",,,,,,0.4910890894315121,1.0,0.9849005237854084,-0.688577650661865,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 27, lag 2",,,,,,0.2867291275408521,1.0,0.9849005237854084,-1.0653244601839345,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 28, lag 2",,,,,,0.6274516352778966,1.0,0.9849005237854084,0.4853168068955488,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 29, lag 2",,,,,,0.9018105658372498,1.0,0.9926185482854676,-0.1233744785342008,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 30, lag 2",,,,,,0.601564680498695,1.0,0.9849005237854084,0.5221517456129574,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 31, lag 2",,,,,,0.2460672020514325,1.0,0.9849005237854084,1.15995481814307,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 32, lag 2",,,,,,0.8951277795944005,1.0,0.9926185482854676,-0.1318185932555147,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 33, lag 2",,,,,,0.0462831845549702,1.0,0.9849005237854084,-1.9928015264824857,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 34, lag 2",,,,,,0.514790805827167,1.0,0.9849005237854084,0.6513961336377958,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 35, lag 2",,,,,,0.586452622779311,1.0,0.9849005237854084,-0.5439837971312813,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 36, lag 2",,,,,,0.4444767190464123,1.0,0.9849005237854084,0.7646554867509576,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 37, lag 2",,,,,,0.5197248028150298,1.0,0.9849005237854084,-0.643769672143805,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 1, lag 3",,,,,,0.677205265389234,1.0,0.9849005237854084,-0.4162798091687877,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 2, lag 3",,,,,,0.6304316509402452,1.0,0.9849005237854084,0.4811193856987545,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 3, lag 3",,,,,,0.7023739899214627,1.0,0.9888013101898044,-0.3821177992341472,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 4, lag 3",,,,,,0.7691389589777256,1.0,0.9926185482854676,0.2935013614894452,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 5, lag 3",,,,,,0.2752429049452206,1.0,0.9849005237854084,-1.0910681302254968,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 6, lag 3",,,,,,0.4401038607913986,1.0,0.9849005237854084,0.7720178409869966,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 7, lag 3",,,,,,0.3848617437057533,1.0,0.9849005237854084,0.8689732838722527,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 8, lag 3",,,,,,0.2720205844989687,1.0,0.9849005237854084,-1.0984212568440472,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 9, lag 3",,,,,,0.5619330762672852,1.0,0.9849005237854084,0.5799726283784395,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 10, lag 3",,,,,,0.9523326075628388,1.0,0.9926185482854676,-0.0597777992739433,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 11, lag 3",,,,,,0.2252292563044849,1.0,0.9849005237854084,-1.2127399613507963,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 12, lag 3",,,,,,0.4073504226818553,1.0,0.9849005237854084,0.8285653130754331,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 13, lag 3",,,,,,0.3660836944330057,1.0,0.9849005237854084,0.9038335016459804,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 14, lag 3",,,,,,0.6602990895343064,1.0,0.9849005237854084,-0.439500265715431,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 15, lag 3",,,,,,0.7125169795882347,1.0,0.9888013101898044,-0.3684778213686014,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 16, lag 3",,,,,,0.844834300171482,1.0,0.9926185482854676,-0.1957136496186105,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 17, lag 3",,,,,,0.470934575069458,1.0,0.9849005237854084,0.7209592692525921,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 18, lag 3",,,,,,0.9155143416939542,1.0,0.9926185482854676,-0.1060857191198346,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 19, lag 3",,,,,,0.4165594560483645,1.0,0.9849005237854084,-0.8124046898589592,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 20, lag 3",,,,,,0.3938661490926516,1.0,0.9849005237854084,-0.852627064307506,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 21, lag 3",,,,,,0.0206224724150199,1.0,0.9537893491946718,2.314825708041417,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 22, lag 3",,,,,,0.7845971317909404,1.0,0.9926185482854676,-0.2733331543894762,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 23, lag 3",,,,,,0.2084190885210868,1.0,0.9849005237854084,1.2579244273857086,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 24, lag 3",,,,,,0.1739519772446238,1.0,0.9849005237854084,-1.359614405071906,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 25, lag 3",,,,,,0.9870483852227716,1.0,0.9959290716034832,-0.0162331548206703,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 26, lag 3",,,,,,0.820847913947254,1.0,0.9926185482854676,-0.2264545383482976,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 27, lag 3",,,,,,0.3571632479025003,1.0,0.9849005237854084,0.9207839275471048,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 28, lag 3",,,,,,0.1452174965554848,1.0,0.9849005237854084,1.456633784933394,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 29, lag 3",,,,,,0.1897523230067258,1.0,0.9849005237854084,-1.3113121563792205,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 30, lag 3",,,,,,0.2281900706659795,1.0,0.9849005237854084,1.2050342745970393,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 31, lag 3",,,,,,0.5965295723311483,1.0,0.9849005237854084,0.5293977303217368,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 32, lag 3",,,,,,0.560625313578795,1.0,0.9849005237854084,0.5819129553987736,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 33, lag 3",,,,,,0.2347631840970665,1.0,0.9849005237854084,-1.188178266952479,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 34, lag 3",,,,,,0.6163677582989724,1.0,0.9849005237854084,-0.5010047808010355,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 35, lag 3",,,,,,0.9327083655668608,1.0,0.9926185482854676,-0.0844377861160705,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 36, lag 3",,,,,,0.7728322905881566,1.0,0.9926185482854676,0.2886721320660262,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 37, lag 3",,,,,,0.9512841039187528,1.0,0.9926185482854676,-0.0610943058956207,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 1, lag 4",,,,,,0.943506315859457,1.0,0.9926185482854676,0.0708635970447223,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 2, lag 4",,,,,,0.1552209289074346,1.0,0.9849005237854084,-1.4213297146288073,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 3, lag 4",,,,,,0.7304236695618833,1.0,0.9888013101898044,-0.3445620109247179,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 4, lag 4",,,,,,0.0201994003525445,1.0,0.9537893491946718,-2.322623254450574,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 5, lag 4",,,,,,0.8058418294389911,1.0,0.9926185482854676,0.245793835272631,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 6, lag 4",,,,,,0.13293218229919,1.0,0.9849005237854084,1.502638916202604,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 7, lag 4",,,,,,0.3979758776140193,1.0,0.9849005237854084,-0.8452417477984479,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 8, lag 4",,,,,,0.1125892723590218,1.0,0.9849005237854084,-1.586661756335316,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 9, lag 4",,,,,,0.3530814228951667,1.0,0.9849005237854084,-0.9286289316474852,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 10, lag 4",,,,,,0.421638558960037,1.0,0.9849005237854084,-0.8035817629911034,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 11, lag 4",,,,,,0.3377317177314189,1.0,0.9849005237854084,0.9586567015688476,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 12, lag 4",,,,,,0.9074943319934116,1.0,0.9926185482854676,-0.1161996274651279,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 13, lag 4",,,,,,0.4752190114192379,1.0,0.9849005237854084,0.714013209317868,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 14, lag 4",,,,,,0.7807390061236789,1.0,0.9926185482854676,0.2783561120814208,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 15, lag 4",,,,,,0.1727147683539697,1.0,0.9849005237854084,1.3635324384781444,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 16, lag 4",,,,,,0.8387896009845623,1.0,0.9926185482854676,-0.2034419666006595,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 17, lag 4",,,,,,0.1519492820398864,1.0,0.9849005237854084,-1.432680089506692,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 18, lag 4",,,,,,0.1095357962187058,1.0,0.9849005237854084,1.6002830910986978,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 19, lag 4",,,,,,0.1205828137554619,1.0,0.9849005237854084,1.5523319629655252,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 20, lag 4",,,,,,0.9404107447136258,1.0,0.9926185482854676,-0.0747536195922016,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 21, lag 4",,,,,,0.6707559883726958,1.0,0.9849005237854084,0.4251106859608423,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 22, lag 4",,,,,,0.2385732464627732,1.0,0.9849005237854084,1.1785604540558874,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 23, lag 4",,,,,,0.4205625515061986,1.0,0.9849005237854084,0.8054456609079811,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 24, lag 4",,,,,,0.342711536414517,1.0,0.9849005237854084,0.9488212416787416,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 25, lag 4",,,,,,0.0953161750976452,1.0,0.9849005237854084,1.6679977416333291,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 26, lag 4",,,,,,0.3457083831452475,1.0,0.9849005237854084,-0.9429462761480052,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 27, lag 4",,,,,,0.9322312322844316,1.0,0.9926185482854676,-0.0850379348353644,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 28, lag 4",,,,,,0.339080721918567,1.0,0.9849005237854084,-0.9559832006928888,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 29, lag 4",,,,,,0.0427273730979355,1.0,0.9849005237854084,2.026365212247385,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 30, lag 4",,,,,,0.8866964564625139,1.0,0.9926185482854676,-0.1424855954335594,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 31, lag 4",,,,,,0.1043242496103363,1.0,0.9849005237854084,-1.6242416284375212,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 32, lag 4",,,,,,0.7398823884574517,1.0,0.9888013101898044,0.3320090988580829,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 33, lag 4",,,,,,0.2147208780261655,1.0,0.9849005237854084,1.2406884084920615,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 34, lag 4",,,,,,0.7777038469478337,1.0,0.9926185482854676,-0.2823125713257013,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 35, lag 4",,,,,,0.3729178848209348,1.0,0.9849005237854084,0.8910210363575953,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 36, lag 4",,,,,,0.0687524117402065,1.0,0.9849005237854084,-1.8200432960852964,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 37, lag 4",,,,,,0.117151607692699,1.0,0.9849005237854084,1.5668420846229765,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 1, lag 5",,,,,,0.1038107731213611,1.0,0.9849005237854084,-1.6266532022492115,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 2, lag 5",,,,,,0.6411278268457254,1.0,0.9849005237854084,0.4661224888442243,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 3, lag 5",,,,,,0.8005287526765841,1.0,0.9926185482854676,0.2526628568475869,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 4, lag 5",,,,,,0.732083393059416,1.0,0.9888013101898044,-0.342355473510106,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 5, lag 5",,,,,,0.6007568436038202,1.0,0.9849005237854084,-0.5233124426410427,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 6, lag 5",,,,,,0.7934660051760718,1.0,0.9926185482854676,0.2618124952638333,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 7, lag 5",,,,,,0.681480127856608,1.0,0.9849517472927538,0.4104442007364865,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 8, lag 5",,,,,,0.2641763778297965,1.0,0.9849005237854084,-1.1165743173929112,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 9, lag 5",,,,,,0.2942394397307043,1.0,0.9849005237854084,1.0488667736646442,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 10, lag 5",,,,,,0.0333475787346121,1.0,0.9849005237854084,2.1278734341952767,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 11, lag 5",,,,,,0.8297119002861921,1.0,0.9926185482854676,-0.2150710810573818,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 12, lag 5",,,,,,0.5178399835939369,1.0,0.9849005237854084,0.6466785883088229,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 13, lag 5",,,,,,0.4813671104502418,1.0,0.9849005237854084,0.7041054434180539,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 14, lag 5",,,,,,0.1537659965122771,1.0,0.9849005237854084,-1.426354651993032,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 15, lag 5",,,,,,0.3590494578817691,1.0,0.9849005237854084,0.9171778382705724,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 16, lag 5",,,,,,0.1355423977780589,1.0,0.9849005237854084,-1.4925981886902684,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 17, lag 5",,,,,,0.8211304504153396,1.0,0.9926185482854676,0.2260912493333417,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 18, lag 5",,,,,,0.0662766148621185,1.0,0.9849005237854084,1.8365482369558148,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 19, lag 5",,,,,,0.7635791849535251,1.0,0.9926185482854676,-0.3007840327255299,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 20, lag 5",,,,,,0.6590674506268129,1.0,0.9849005237854084,0.4412010534705344,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 21, lag 5",,,,,,0.616392988831012,1.0,0.9849005237854084,-0.5009689309246991,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 22, lag 5",,,,,,0.4853074790915678,1.0,0.9849005237854084,0.6977916862788383,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 23, lag 5",,,,,,0.0756073013361471,1.0,0.9849005237854084,1.776762638945818,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 24, lag 5",,,,,,0.9451395680046644,1.0,0.9926185482854676,-0.0688116207371263,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 25, lag 5",,,,,,0.624124500960148,1.0,0.9849005237854084,-0.4900132809166609,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 26, lag 5",,,,,,0.1545289770425774,1.0,0.9849005237854084,-1.4237150439250552,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 27, lag 5",,,,,,0.7316908188347829,1.0,0.9888013101898044,-0.3428772346894691,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 28, lag 5",,,,,,0.1589943212520673,1.0,0.9849005237854084,-1.4084619671705614,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 29, lag 5",,,,,,0.733715469768322,1.0,0.9888013101898044,-0.3401873157109078,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 30, lag 5",,,,,,0.0770504561856263,1.0,0.9849005237854084,-1.7680624970161885,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 31, lag 5",,,,,,0.692615967151696,1.0,0.9888013101898044,-0.3953074971283309,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 32, lag 5",,,,,,0.6893683135421784,1.0,0.9888013101898044,-0.3997124602800977,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 33, lag 5",,,,,,0.4890783322578756,1.0,0.9849005237854084,0.6917754880932828,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 34, lag 5",,,,,,0.9870419171918996,1.0,0.9959290716034832,-0.0162412623638968,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 35, lag 5",,,,,,0.7712323842884945,1.0,0.9926185482854676,-0.2907632624146081,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 36, lag 5",,,,,,0.3699633504459175,1.0,0.9849005237854084,-0.896542016370457,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 37, lag 5",,,,,,0.5345610869064151,1.0,0.9849005237854084,-0.6210585704296497,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 1, lag 6",,,,,,0.3989878295809633,1.0,0.9849005237854084,0.8434303040824376,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 2, lag 6",,,,,,0.2437683705376967,1.0,0.9849005237854084,-1.1656193754975794,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 3, lag 6",,,,,,0.9734988750913012,1.0,0.9959290716034832,0.0332203437715457,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 4, lag 6",,,,,,0.1115834545537998,1.0,0.9849005237854084,1.5911160791151198,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 5, lag 6",,,,,,0.7482820725760683,1.0,0.9888013101898044,0.3209054118915033,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 6, lag 6",,,,,,0.6173766914022083,1.0,0.9849005237854084,0.4995716964408311,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 7, lag 6",,,,,,0.566717324058055,1.0,0.9849005237854084,-0.5728927347989174,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 8, lag 6",,,,,,0.2603133363975572,1.0,0.9849005237854084,-1.1256508476673497,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 9, lag 6",,,,,,0.8768785496114571,1.0,0.9926185482854676,0.1549274034967847,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 10, lag 6",,,,,,0.2863769464702972,1.0,0.9849005237854084,-1.0661033034575942,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 11, lag 6",,,,,,0.8227690949660558,1.0,0.9926185482854676,-0.2239848458219282,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 12, lag 6",,,,,,0.7027850890442795,1.0,0.9888013101898044,0.3815635985408615,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 13, lag 6",,,,,,0.810760139419264,1.0,0.9926185482854676,0.2394455162431386,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 14, lag 6",,,,,,0.7588447913016937,1.0,0.9926185482854676,0.3069981356263116,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 15, lag 6",,,,,,0.7632435613487654,1.0,0.9926185482854676,0.3012241685637091,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 16, lag 6",,,,,,0.1456575236016285,1.0,0.9849005237854084,-1.455042400380845,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 17, lag 6",,,,,,0.146780759007637,1.0,0.9849005237854084,-1.450996772226014,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 18, lag 6",,,,,,0.2659613812367914,1.0,0.9849005237854084,-1.1124112233034844,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 19, lag 6",,,,,,0.5977637146828849,1.0,0.9849005237854084,0.5276191271805744,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 20, lag 6",,,,,,0.9278745099898142,1.0,0.9926185482854676,-0.0905193600770415,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 21, lag 6",,,,,,0.4527292188759942,1.0,0.9849005237854084,-0.7508727874653918,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 22, lag 6",,,,,,0.2460834969545852,1.0,0.9849005237854084,1.1599147985924043,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 23, lag 6",,,,,,0.404140505328559,1.0,0.9849005237854084,0.8342493176809532,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 24, lag 6",,,,,,0.2772823902370996,1.0,0.9849005237854084,-1.0864444831530018,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 25, lag 6",,,,,,0.4402295584331676,1.0,0.9849005237854084,-0.7718056271204534,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 26, lag 6",,,,,,0.2460834969545848,1.0,0.9849005237854084,1.159914798592405,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 27, lag 6",,,,,,0.7252965233675619,1.0,0.9888013101898044,-0.3513890137007724,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 28, lag 6",,,,,,0.0394620903570622,1.0,0.9849005237854084,2.0593357046488183,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 29, lag 6",,,,,,0.72059869398351,1.0,0.9888013101898044,0.3576587666253141,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 30, lag 6",,,,,,0.9074458236208798,1.0,0.9926185482854676,0.1162608357466123,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 31, lag 6",,,,,,0.0666362054682886,1.0,0.9849005237854084,-1.8341198500877212,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 32, lag 6",,,,,,0.4261269044393421,1.0,0.9849005237854084,0.7958367909716783,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 33, lag 6",,,,,,0.5033301864061088,1.0,0.9849005237854084,-0.6692591402627596,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 34, lag 6",,,,,,0.5065418123888338,1.0,0.9849005237854084,-0.6642320360115591,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 35, lag 6",,,,,,0.2336102051327448,1.0,0.9849005237854084,-1.1911105082694171,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 36, lag 6",,,,,,0.5314862866461465,1.0,0.9849005237854084,-0.6257387889943995,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 37, lag 6",,,,,,0.6123398051571443,1.0,0.9849005237854084,0.5067363737572786,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 1, lag 7",,,,,,0.8907276291211493,1.0,0.9926185482854676,0.1373835548475674,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 2, lag 7",,,,,,0.4703972636467166,1.0,0.9849005237854084,0.7218328279754537,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 3, lag 7",,,,,,0.6576062735963536,1.0,0.9849005237854084,-0.4432204706899729,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 4, lag 7",,,,,,0.383804810165492,1.0,0.9849005237854084,0.8709072274908556,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 5, lag 7",,,,,,0.1275711021626231,1.0,0.9849005237854084,-1.5237502876529507,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 6, lag 7",,,,,,0.6207245115959317,1.0,0.9849005237854084,-0.4948237874786285,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 7, lag 7",,,,,,0.6248782634447223,1.0,0.9849005237854084,-0.4889483508250428,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 8, lag 7",,,,,,0.307012644767928,1.0,0.9849005237854084,1.0215104835340516,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 9, lag 7",,,,,,0.6382438018396684,1.0,0.9849005237854084,-0.4701556717660786,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 10, lag 7",,,,,,0.9244845486992308,1.0,0.9926185482854676,-0.0947863254197793,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 11, lag 7",,,,,,0.5889618295673867,1.0,0.9849005237854084,0.540341085048898,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 12, lag 7",,,,,,0.7088158513482128,1.0,0.9888013101898044,0.3734469101583768,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 13, lag 7",,,,,,0.4937921161144215,1.0,0.9849005237854084,0.6842899116184282,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 14, lag 7",,,,,,0.1010115414548892,1.0,0.9849005237854084,-1.639969342635266,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 15, lag 7",,,,,,0.7347755014412521,1.0,0.9888013101898044,0.3387799568731445,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 16, lag 7",,,,,,0.8917748709621005,1.0,0.9926185482854676,-0.1360587069638351,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 17, lag 7",,,,,,0.2217532196358688,1.0,0.9849005237854084,-1.2218794449857415,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 18, lag 7",,,,,,0.3809506262159792,1.0,0.9849005237854084,-0.8761460774463691,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 19, lag 7",,,,,,0.7977980496374389,1.0,0.9926185482854676,0.2561978746828475,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 20, lag 7",,,,,,0.670519368015321,1.0,0.9849005237854084,0.4254353129856828,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 21, lag 7",,,,,,0.3169348035881218,1.0,0.9849005237854084,-1.000776644006082,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 22, lag 7",,,,,,0.2499001377202981,1.0,0.9849005237854084,1.1505919708606611,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 23, lag 7",,,,,,0.1883312570644661,1.0,0.9849005237854084,1.3155317409316345,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 24, lag 7",,,,,,0.3995207711911397,1.0,0.9849005237854084,-0.8424774242126584,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 25, lag 7",,,,,,0.9647565942083176,1.0,0.9959290716034832,0.0441854321054682,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 26, lag 7",,,,,,0.828311813985628,1.0,0.9926185482854676,-0.2168672332340931,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 27, lag 7",,,,,,0.1186486581398421,1.0,0.9849005237854084,-1.5604708296053145,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 28, lag 7",,,,,,0.7372761290608769,1.0,0.9888013101898044,0.3354626313573606,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 29, lag 7",,,,,,0.2095345846778894,1.0,0.9849005237854084,-1.25484623522384,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 30, lag 7",,,,,,0.7357765836079062,1.0,0.9888013101898044,0.3374514786173459,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 31, lag 7",,,,,,0.8976469597417986,1.0,0.9926185482854676,-0.1286343815786024,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 32, lag 7",,,,,,0.2045625372480516,1.0,0.9849005237854084,1.2686594883272326,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 33, lag 7",,,,,,0.6518990337379444,1.0,0.9849005237854084,0.4511255919896991,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 34, lag 7",,,,,,0.5308714765650691,1.0,0.9849005237854084,-0.626676247702123,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 35, lag 7",,,,,,0.3629460278127149,1.0,0.9849005237854084,0.9097658125331992,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 36, lag 7",,,,,,0.9485601225921392,1.0,0.9926185482854676,0.0645150516538026,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 37, lag 7",,,,,,0.9634652372048236,1.0,0.9959290716034832,-0.0458055474791079,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 1, lag 8",,,,,,0.1187283968552514,1.0,0.9849005237854084,-1.560133244446368,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 2, lag 8",,,,,,0.6250672879985688,1.0,0.9849005237854084,0.488681380299133,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 3, lag 8",,,,,,0.8459105615499234,1.0,0.9926185482854676,-0.1943388576869825,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 4, lag 8",,,,,,0.5321828634184965,1.0,0.9849005237854084,0.6246773169455478,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 5, lag 8",,,,,,0.8988377979183936,1.0,0.9926185482854676,0.1271296331026629,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 6, lag 8",,,,,,0.0826257024809983,1.0,0.9849005237854084,-1.7356502084174197,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 7, lag 8",,,,,,0.8156861325812194,1.0,0.9926185482854676,0.2330969379552334,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 8, lag 8",,,,,,0.0033995615936841,1.0,0.6124979633239852,2.9290898301269954,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 9, lag 8",,,,,,0.4830183732520303,1.0,0.9849005237854084,-0.7014561783616223,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 10, lag 8",,,,,,0.380741620112304,1.0,0.9849005237854084,0.8765306526180325,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 11, lag 8",,,,,,0.0735857600243843,1.0,0.9849005237854084,1.7891804442939887,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 12, lag 8",,,,,,0.2393314043629155,1.0,0.9849005237854084,-1.1766595865369784,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 13, lag 8",,,,,,0.6437240516411828,1.0,0.9849005237854084,-0.4624982574691376,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 14, lag 8",,,,,,0.1218816381192999,1.0,0.9849005237854084,1.546923730106867,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 15, lag 8",,,,,,0.5869593266206223,1.0,0.9849005237854084,-0.5432476153452824,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 16, lag 8",,,,,,0.921532954481286,1.0,0.9926185482854676,-0.0985029186543999,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 17, lag 8",,,,,,0.4505571791723068,1.0,0.9849005237854084,-0.7544864491455002,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 18, lag 8",,,,,,0.5222500116294083,1.0,0.9849005237854084,-0.6398809315892592,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 19, lag 8",,,,,,0.9878539710229144,1.0,0.9959290716034832,-0.0152233778148793,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 20, lag 8",,,,,,0.1428588511089405,1.0,0.9849005237854084,1.465227529353568,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 21, lag 8",,,,,,0.2285394494999859,1.0,0.9849005237854084,-1.2041297069953871,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 22, lag 8",,,,,,0.3651761101259527,1.0,0.9849005237854084,0.90554617310626,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 23, lag 8",,,,,,0.5135251158147549,1.0,0.9849005237854084,-0.6533586097533763,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 24, lag 8",,,,,,0.0088688089439097,1.0,0.6124979633239852,-2.617070239442263,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 25, lag 8",,,,,,0.1817486314399862,1.0,0.9849005237854084,-1.3353903195280357,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 26, lag 8",,,,,,0.8062583119789117,1.0,0.9926185482854676,0.2452558790794724,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 27, lag 8",,,,,,0.6703719682270717,1.0,0.9849005237854084,0.4256375581257295,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 28, lag 8",,,,,,0.0099323994052538,1.0,0.6124979633239852,2.5781739162089283,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 29, lag 8",,,,,,0.4557613507090161,1.0,0.9849005237854084,-0.7458445068690935,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 30, lag 8",,,,,,0.4641616341769532,1.0,0.9849005237854084,-0.7320113598612039,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 31, lag 8",,,,,,0.4148949139024179,1.0,0.9849005237854084,0.8153099514615636,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 32, lag 8",,,,,,0.5345630848457734,1.0,0.9849005237854084,-0.6210555337532973,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 33, lag 8",,,,,,0.8627143833873744,1.0,0.9926185482854676,0.172919907576681,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 34, lag 8",,,,,,0.6128018629050025,1.0,0.9849005237854084,0.5060780443826639,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 35, lag 8",,,,,,0.4587116283867091,1.0,0.9849005237854084,-0.7409700033211291,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 36, lag 8",,,,,,0.9329512167623248,1.0,0.9926185482854676,-0.0841323342422767,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 37, lag 8",,,,,,0.0912986756734545,1.0,0.9849005237854084,-1.6885866245929873,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 1, lag 9",,,,,,0.3044946658393459,1.0,0.9849005237854084,-1.0268424311073994,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 2, lag 9",,,,,,0.408067604020239,1.0,0.9849005237854084,-0.8272990113202194,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 3, lag 9",,,,,,0.2546598634931611,1.0,0.9849005237854084,-1.139103798227537,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 4, lag 9",,,,,,0.4474317058525094,1.0,0.9849005237854084,-0.7597037179818569,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 5, lag 9",,,,,,0.6757863552741881,1.0,0.9849005237854084,-0.418219889253114,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 6, lag 9",,,,,,0.9845974880219692,1.0,0.9959290716034832,-0.0193053851245996,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 7, lag 9",,,,,,0.4767644189176819,1.0,0.9849005237854084,0.7115161946904482,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 8, lag 9",,,,,,0.049799127162212,1.0,0.9849005237854084,1.9616853614188967,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 9, lag 9",,,,,,0.2913521978348556,1.0,0.9849005237854084,1.0551599057597394,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 10, lag 9",,,,,,0.3968042883653475,1.0,0.9849005237854084,-0.8473424206734064,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 11, lag 9",,,,,,0.2598211762558146,1.0,0.9849005237854084,-1.1268138907161085,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 12, lag 9",,,,,,0.920173453498434,1.0,0.9926185482854676,0.1002152320079258,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 13, lag 9",,,,,,0.8433843344816614,1.0,0.9926185482854676,-0.1975663885221562,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 14, lag 9",,,,,,0.5693676030980814,1.0,0.9849005237854084,0.5689831085937896,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 15, lag 9",,,,,,0.7146231878127158,1.0,0.9888013101898044,0.3656541169858724,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 16, lag 9",,,,,,0.6712350606392445,1.0,0.9849005237854084,0.4244535685231804,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 17, lag 9",,,,,,0.4450789497720623,1.0,0.9849005237854084,-0.7636447905051587,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 18, lag 9",,,,,,0.0054090193382047,1.0,0.6124979633239852,2.781608820384238,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 19, lag 9",,,,,,0.4157158698303442,1.0,0.9849005237854084,-0.8138762113770429,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 20, lag 9",,,,,,0.1545154287740253,1.0,0.9849005237854084,-1.4237618290672178,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 21, lag 9",,,,,,0.8391830911517668,1.0,0.9926185482854676,-0.2029385134909734,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 22, lag 9",,,,,,0.5089327776948529,1.0,0.9849005237854084,0.6605003753518642,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 23, lag 9",,,,,,0.9366664705071628,1.0,0.9926185482854676,-0.079460346810907,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 24, lag 9",,,,,,0.4160606587166994,1.0,0.9849005237854084,-0.8132745612341014,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 25, lag 9",,,,,,0.8064925067314763,1.0,0.9926185482854676,-0.2449534089446882,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 26, lag 9",,,,,,0.8134846208379706,1.0,0.9926185482854676,0.2359330513477317,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 27, lag 9",,,,,,0.6432257849992092,1.0,0.9849005237854084,0.4631933464351622,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 28, lag 9",,,,,,0.0048862440678468,1.0,0.6124979633239852,2.8144390620660475,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 29, lag 9",,,,,,0.2582165710121882,1.0,0.9849005237854084,1.1306164255803963,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 30, lag 9",,,,,,0.2476208470706358,1.0,0.9849005237854084,-1.1561474576651145,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 31, lag 9",,,,,,0.7417020163683183,1.0,0.9888013101898044,0.3296002729019691,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 32, lag 9",,,,,,0.5656337506996003,1.0,0.9849005237854084,0.5744937174984855,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 33, lag 9",,,,,,0.7069220905102754,1.0,0.9888013101898044,-0.3759930128221018,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 34, lag 9",,,,,,0.3404452971175169,1.0,0.9849005237854084,0.9532857745103752,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 35, lag 9",,,,,,0.6059244281134869,1.0,0.9849005237854084,-0.5158997508469766,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 36, lag 9",,,,,,0.4554748192446882,1.0,0.9849005237854084,-0.7463188631327221,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 37, lag 9",,,,,,0.5446676184466488,1.0,0.9849005237854084,-0.6057698120131374,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 1, lag 10",,,,,,0.4584393487635085,1.0,0.9849005237854084,-0.7414191302831981,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 2, lag 10",,,,,,0.7352577202609551,1.0,0.9888013101898044,0.3381399576689465,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 3, lag 10",,,,,,0.0677192520930505,1.0,0.9849005237854084,-1.826870437382602,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 4, lag 10",,,,,,0.5947573793335614,1.0,0.9849005237854084,-0.5319546874482203,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 5, lag 10",,,,,,0.6702574486668931,1.0,0.9849005237854084,-0.4257947007934928,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 6, lag 10",,,,,,0.9854390933925892,1.0,0.9959290716034832,0.0182504031848316,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 7, lag 10",,,,,,0.0829931761967911,1.0,0.9849005237854084,-1.733576933115524,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 8, lag 10",,,,,,0.2979158296344762,1.0,0.9849005237854084,1.040913211294617,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 9, lag 10",,,,,,0.2961436051813044,1.0,0.9849005237854084,1.0447390203549387,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 10, lag 10",,,,,,0.1109185160853615,1.0,0.9849005237854084,1.59407822172583,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 11, lag 10",,,,,,0.5149082076482348,1.0,0.9849005237854084,-0.6512142271064083,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 12, lag 10",,,,,,0.9050952936348656,1.0,0.9926185482854676,-0.1192272810681154,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 13, lag 10",,,,,,0.9841216085524628,1.0,0.9959290716034832,0.0199019262155777,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 14, lag 10",,,,,,0.575432139774584,1.0,0.9849005237854084,0.5600693438292454,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 15, lag 10",,,,,,0.3132231502286838,1.0,0.9849005237854084,1.0084819468054669,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 16, lag 10",,,,,,0.1393823897205358,1.0,0.9849005237854084,1.47809485986037,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 17, lag 10",,,,,,0.6755266092103877,1.0,0.9849005237854084,0.4185752111349475,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 18, lag 10",,,,,,0.7469346350804249,1.0,0.9888013101898044,0.322683914912084,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 19, lag 10",,,,,,0.1068468647821397,1.0,0.9849005237854084,-1.612529044939215,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 20, lag 10",,,,,,0.7010009699184765,1.0,0.9888013101898044,-0.383969612699319,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 21, lag 10",,,,,,0.2588901855052878,1.0,0.9849005237854084,-1.1290181303765183,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 22, lag 10",,,,,,0.6778091601237108,1.0,0.9849005237854084,0.4154545775974673,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 23, lag 10",,,,,,0.4103577044375575,1.0,0.9849005237854084,-0.8232643105280785,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 24, lag 10",,,,,,0.9850335048280652,1.0,0.9959290716034832,-0.0187588201109326,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 25, lag 10",,,,,,0.5379341643045552,1.0,0.9849005237854084,0.6159399334370256,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 26, lag 10",,,,,,0.9698743570346516,1.0,0.9959290716034832,0.0377658696345078,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 27, lag 10",,,,,,0.5873856011622569,1.0,0.9849005237854084,-0.5426285159473144,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 28, lag 10",,,,,,0.1037565402132748,1.0,0.9849005237854084,1.6269084634076123,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 29, lag 10",,,,,,0.6787827934196734,1.0,0.9849005237854084,0.4141246877806964,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 30, lag 10",,,,,,0.2633143790656858,1.0,0.9849005237854084,-1.1185916693556754,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 31, lag 10",,,,,,0.2673387025324286,1.0,0.9849005237854084,-1.1092120800574343,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 32, lag 10",,,,,,0.7454915018685402,1.0,0.9888013101898044,0.3245898609577887,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 33, lag 10",,,,,,0.512983800796623,1.0,0.9849005237854084,-0.654198697235118,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 34, lag 10",,,,,,0.2656323231363805,1.0,0.9849005237854084,-1.1131772225378895,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 35, lag 10",,,,,,0.955060008620612,1.0,0.9926185482854676,-0.0563537398317734,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 36, lag 10",,,,,,0.8593651066804084,1.0,0.9926185482854676,0.1771824165821066,0.0,Autocorrelation x sqrt(n)
+Dataset randomness,Autocorrelation of each number and lag,,"Number 37, lag 10",,,,,,0.6333286535432636,1.0,0.9849005237854084,0.4770470005667128,0.0,Autocorrelation x sqrt(n)

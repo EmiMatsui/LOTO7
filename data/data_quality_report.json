@@ -1,0 +1,141 @@
+{
+  "source": "http://sougaku.com/loto7/data/list1/",
+  "scraped_at": "2026-12-26T00:05:16+00:00",
+  "draws": 709,
+  "first_draw": 1,
+  "last_draw": 709,
+  "first_date": "2013-04-05",
+  "last_date": "2026-12-25",
+  "duplicate_draw_numbers": [],
+  "missing_draw_numbers": [],
+  "dates_out_of_order": [],
+  "gaps_other_than_7_days": [
+    {
+      "draw_no": 40,
+      "previous": "2013-12-27",
+      "date": "2014-01-10",
+      "days": 14
+    },
+    {
+      "draw_no": 91,
+      "previous": "2014-12-26",
+      "date": "2015-01-09",
+      "days": 14
+    },
+    {
+      "draw_no": 142,
+      "previous": "2015-12-25",
+      "date": "2016-01-08",
+      "days": 14
+    },
+    {
+      "draw_no": 350,
+      "previous": "2019-12-27",
+      "date": "2020-01-10",
+      "days": 14
+    },
+    {
+      "draw_no": 401,
+      "previous": "2020-12-25",
+      "date": "2021-01-08",
+      "days": 14
+    },
+    {
+      "draw_no": 452,
+      "previous": "2021-12-24",
+      "date": "2022-01-07",
+      "days": 14
+    },
+    {
+      "draw_no": 483,
+      "previous": "2022-08-05",
+      "date": "2022-08-13",
+      "days": 8
+    },
+    {
+      "draw_no": 484,
+      "previous": "2022-08-13",
+      "date": "2022-08-19",
+      "days": 6
+    },
+    {
+      "draw_no": 608,
+      "previous": "2024-12-27",
+      "date": "2025-01-10",
+      "days": 14
+    },
+    {
+      "draw_no": 659,
+      "previous": "2025-12-26",
+      "date": "2026-01-09",
+      "days": 14
+    }
+  ],
+  "problems": {},
+  "download_errors": {},
+  "suspicious_source_values": [
+    {
+      "draw_no": 18,
+      "tier": 4,
+      "reason": "winners x prize / sales is 0.10 times that of neighbouring draws"
+    },
+    {
+      "draw_no": 55,
+      "tier": 3,
+      "reason": "winners x prize / sales is 0.16 times that of neighbouring draws"
+    },
+    {
+      "draw_no": 239,
+      "tier": 3,
+      "reason": "winners x prize / sales is 0.10 times that of neighbouring draws"
+    },
+    {
+      "draw_no": 241,
+      "tier": 5,
+      "reason": "winners x prize / sales is 0.10 times that of neighbouring draws"
+    },
+    {
+      "draw_no": 281,
+      "tier": 2,
+      "reason": "winners x prize / sales is 0.71 times that of neighbouring draws"
+    },
+    {
+      "draw_no": 281,
+      "tier": 3,
+      "reason": "winners x prize / sales is 0.71 times that of neighbouring draws"
+    },
+    {
+      "draw_no": 281,
+      "tier": 4,
+      "reason": "winners x prize / sales is 0.71 times that of neighbouring draws"
+    },
+    {
+      "draw_no": 281,
+      "tier": 5,
+      "reason": "winners x prize / sales is 0.72 times that of neighbouring draws"
+    },
+    {
+      "draw_no": 281,
+      "tier": 6,
+      "reason": "winners x prize / sales is 0.72 times that of neighbouring draws"
+    },
+    {
+      "draw_no": 369,
+      "tier": 2,
+      "reason": "winners x prize / sales is 10.00 times that of neighbouring draws"
+    },
+    {
+      "draw_no": 388,
+      "tier": 5,
+      "reason": "winners x prize / sales is 1.42 times that of neighbouring draws"
+    },
+    {
+      "draw_no": 598,
+      "tier": 1,
+      "reason": "0 winners but prize is 9"
+    }
+  ],
+  "empty_values": {
+    "tier1_prize_yen": 365
+  }
+}

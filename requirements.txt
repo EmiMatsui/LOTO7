@@ -1,0 +1,14 @@
+numpy
+pandas
+scipy
+scikit-learn
+xgboost
+lightgbm
+torch
+optuna
+shap
+plotly
+streamlit
+pyyaml
+openpyxl
+pytest

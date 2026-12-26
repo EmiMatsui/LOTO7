@@ -1,0 +1,65 @@
+seed: 20261225
+
+data:
+  path: data/loto7_draws.csv
+  columns: null          # null = detect; or {draw: ..., date: ..., main: [...], bonus: [...]}
+
+paths:
+  results: results
+  models: models
+
+split:
+  train: 0.70
+  validation: 0.15       # the rest is the final test period
+
+workers: 4               # parallel processes; each model uses one thread
+warmup: 100              # first draws that are history only, never training targets
+sequence_max: 20         # longest history given to the sequence models
+
+# Models are refitted after this many draws. Features always include every draw
+# before the one being predicted, whatever the refit interval.
+refit_every:
+  default: 1
+  random_forest: 10
+  extra_trees: 10
+  xgboost: 5
+  lightgbm: 5
+  svm: 10
+  mlp: 20
+  lstm: 20
+  gru: 20
+  transformer: 20
+
+tuning_trials:
+  default: 20
+  random_forest: 12
+  extra_trees: 12
+  svm: 12
+  mlp: 8
+  lstm: 8
+  gru: 8
+  transformer: 8
+
+ensembles:
+  rrf_k: 60
+  stacking_C: 0.01
+  diversity_penalty: 0.002
+  diversity_min: 3
+  diversity_max: 6
+
+evaluation:
+  monte_carlo: 10000     # repeated random-baseline backtests
+  bootstrap: 10000
+  alpha: 0.05
+
+randomness:
+  simulations: 5000      # simulated fair histories
+
+simulation:              # whole pipeline repeated on fair lotteries
+  datasets: 60
+  refit_multiplier: 4    # refit less often than in the real run, to save time
+  # Left out because they are slow: random forest and the neural models.
+  models: [uniform_random, historical_frequency, recency_frequency, bayesian_frequency,
+           logistic_regression, markov, extra_trees, xgboost, lightgbm, svm]
+
+stability_refits: 5

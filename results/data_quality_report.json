@@ -1,0 +1,100 @@
+{
+  "file": "loto7_draws.csv",
+  "sha256": "1b7a4b61b2fd3782c7a757aedd233a148a7513070bcf9866e958435ed26503a4",
+  "rows_in_file": 709,
+  "rows_used": 709,
+  "columns_detected": {
+    "draw": "draw_no",
+    "date": "draw_date",
+    "main": [
+      "n1",
+      "n2",
+      "n3",
+      "n4",
+      "n5",
+      "n6",
+      "n7"
+    ],
+    "bonus": [
+      "b1",
+      "b2"
+    ]
+  },
+  "first_draw": 1,
+  "last_draw": 709,
+  "first_date": "2013-04-05",
+  "last_date": "2026-12-25",
+  "excluded_rows": {
+    "missing_value": [],
+    "number_out_of_range": [],
+    "not_a_whole_number": [],
+    "repeated_number": [],
+    "duplicated_draw_number": [],
+    "duplicated_date": []
+  },
+  "missing_draw_numbers": [],
+  "draw_numbers_follow_dates": true,
+  "gaps_other_than_7_days": [
+    {
+      "draw_no": 40,
+      "days": 14
+    },
+    {
+      "draw_no": 91,
+      "days": 14
+    },
+    {
+      "draw_no": 142,
+      "days": 14
+    },
+    {
+      "draw_no": 350,
+      "days": 14
+    },
+    {
+      "draw_no": 401,
+      "days": 14
+    },
+    {
+      "draw_no": 452,
+      "days": 14
+    },
+    {
+      "draw_no": 483,
+      "days": 8
+    },
+    {
+      "draw_no": 484,
+      "days": 6
+    },
+    {
+      "draw_no": 608,
+      "days": 14
+    },
+    {
+      "draw_no": 659,
+      "days": 14
+    }
+  ],
+  "empty_values_by_column": {
+    "tier1_prize_yen": 365
+  },
+  "bonus_available": true,
+  "split": {
+    "training": {
+      "draws": 496,
+      "from": "2013-04-05",
+      "to": "2022-11-11"
+    },
+    "validation": {
+      "draws": 107,
+      "from": "2022-11-18",
+      "to": "2024-11-29"
+    },
+    "test": {
+      "draws": 106,
+      "from": "2024-12-06",
+      "to": "2026-12-25"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "scaled_chi2_false_positive_rate": 0.0534,
+  "unscaled_chi2_false_positive_rate": 0.0046,
+  "nominal_rate": 0.05,
+  "simulations": 5000
+}

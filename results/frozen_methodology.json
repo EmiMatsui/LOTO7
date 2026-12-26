@@ -1,0 +1,239 @@
+{
+  "frozen_at": "2026-12-26T00:32:32+00:00",
+  "seed": 20261225,
+  "data_sha256": "1b7a4b61b2fd3782c7a757aedd233a148a7513070bcf9866e958435ed26503a4",
+  "training_cutoff": "2024-11-29",
+  "test_starts": "2024-12-06",
+  "split": {
+    "tune_start": 389,
+    "train_end": 496,
+    "val_end": 603,
+    "total": 709
+  },
+  "refit_every": {
+    "uniform_random": 1,
+    "historical_frequency": 1,
+    "recency_frequency": 1,
+    "bayesian_frequency": 1,
+    "logistic_regression": 1,
+    "markov": 1,
+    "random_forest": 10,
+    "extra_trees": 10,
+    "xgboost": 5,
+    "lightgbm": 5,
+    "svm": 10,
+    "mlp": 20,
+    "lstm": 20,
+    "gru": 20,
+    "transformer": 20
+  },
+  "dropped_groups": [],
+  "params": {
+    "uniform_random": {},
+    "historical_frequency": {},
+    "recency_frequency": {
+      "halflife": 308.4732464926453
+    },
+    "bayesian_frequency": {
+      "prior_draws": 8749.513404917849
+    },
+    "logistic_regression": {
+      "C": 0.9723457796322429
+    },
+    "markov": {
+      "smoothing": 4930.379751175979
+    },
+    "random_forest": {
+      "max_depth": 7,
+      "min_samples_leaf": 33,
+      "max_features": 0.25525849543960494
+    },
+    "extra_trees": {
+      "max_depth": 2,
+      "min_samples_leaf": 145,
+      "max_features": 0.774533401862257
+    },
+    "xgboost": {
+      "n_estimators": 16,
+      "learning_rate": 0.0227443641745933,
+      "max_depth": 2,
+      "min_child_weight": 62.60893678422825,
+      "reg_lambda": 19.861673678337286
+    },
+    "lightgbm": {
+      "n_estimators": 14,
+      "learning_rate": 0.006620816752281325,
+      "num_leaves": 9,
+      "min_child_samples": 38,
+      "reg_lambda": 198.2890864389325
+    },
+    "svm": {
+      "C": 0.031599378662707275,
+      "gamma": 0.002104339539934945
+    },
+    "mlp": {
+      "hidden": 32,
+      "dropout": 0.5456160508572592,
+      "weight_decay": 0.0018328276532056716
+    },
+    "lstm": {
+      "hidden": 32,
+      "dropout": 0.18298437690368188,
+      "weight_decay": 0.03288800835801476,
+      "length": 10
+    },
+    "gru": {
+      "hidden": 8,
+      "dropout": 0.15240769124972645,
+      "weight_decay": 0.4517093439348907,
+      "length": 5
+    },
+    "transformer": {
+      "hidden": 16,
+      "dropout": 0.1173392910160351,
+      "weight_decay": 0.012446068606019307,
+      "length": 5
+    }
+  },
+  "tuning_log_loss": {
+    "uniform_random": 0.4850451425563366,
+    "historical_frequency": 0.48645776767286136,
+    "recency_frequency": 0.48634388226802805,
+    "bayesian_frequency": 0.4850427061647563,
+    "logistic_regression": 0.4845104627170701,
+    "markov": 0.48505765035932014,
+    "random_forest": 0.4848985893005227,
+    "extra_trees": 0.48489094197938926,
+    "xgboost": 0.48498045637522585,
+    "lightgbm": 0.48505289291983805,
+    "svm": 0.4847638009500307,
+    "mlp": 0.48495838455673346,
+    "lstm": 0.4849011862117257,
+    "gru": 0.4849092757321219,
+    "transformer": 0.4847349220465363
+  },
+  "tuning_trials": {
+    "uniform_random": 0,
+    "historical_frequency": 0,
+    "recency_frequency": 20,
+    "bayesian_frequency": 20,
+    "logistic_regression": 20,
+    "markov": 20,
+    "random_forest": 12,
+    "extra_trees": 12,
+    "xgboost": 20,
+    "lightgbm": 20,
+    "svm": 12,
+    "mlp": 8,
+    "lstm": 8,
+    "gru": 8,
+    "transformer": 8
+  },
+  "calibration_slopes": {
+    "uniform_random": 0.0,
+    "historical_frequency": 0.0,
+    "recency_frequency": 0.0,
+    "bayesian_frequency": 0.0,
+    "logistic_regression": 0.0,
+    "markov": 0.014071006537215503,
+    "random_forest": 0.0,
+    "extra_trees": 0.0,
+    "xgboost": 0.0,
+    "lightgbm": 0.0,
+    "svm": 0.07443825146952011,
+    "mlp": 0.0,
+    "lstm": 0.0,
+    "gru": 0.0,
+    "transformer": 0.0,
+    "equal_weight": 0.0,
+    "performance_weighted": 1.0213643105282681,
+    "rank_aggregation": 0.0,
+    "stacking": 1.3443936484251566,
+    "diversity_aware": 0.0
+  },
+  "ensembles": {
+    "equal_weight": {
+      "weights": {
+        "historical_frequency": 0.07142857142857142,
+        "recency_frequency": 0.07142857142857142,
+        "bayesian_frequency": 0.07142857142857142,
+        "logistic_regression": 0.07142857142857142,
+        "markov": 0.07142857142857142,
+        "random_forest": 0.07142857142857142,
+        "extra_trees": 0.07142857142857142,
+        "xgboost": 0.07142857142857142,
+        "lightgbm": 0.07142857142857142,
+        "svm": 0.07142857142857142,
+        "mlp": 0.07142857142857142,
+        "lstm": 0.07142857142857142,
+        "gru": 0.07142857142857142,
+        "transformer": 0.07142857142857142
+      }
+    },
+    "performance_weighted": {
+      "weights": {
+        "uniform_random": 0.8298357158494882,
+        "historical_frequency": 0.0,
+        "recency_frequency": 0.0,
+        "bayesian_frequency": 0.0,
+        "logistic_regression": 0.0,
+        "markov": 0.07947911520700207,
+        "random_forest": 0.0,
+        "extra_trees": 0.0,
+        "xgboost": 0.0,
+        "lightgbm": 0.0,
+        "svm": 0.09068516894350966,
+        "mlp": 0.0,
+        "lstm": 0.0,
+        "gru": 0.0,
+        "transformer": 0.0
+      }
+    },
+    "rank_aggregation": {
+      "members": [
+        "historical_frequency",
+        "recency_frequency",
+        "bayesian_frequency",
+        "logistic_regression",
+        "markov",
+        "random_forest",
+        "extra_trees",
+        "xgboost",
+        "lightgbm",
+        "svm",
+        "mlp",
+        "lstm",
+        "gru",
+        "transformer"
+      ],
+      "k": 60
+    },
+    "stacking": {
+      "coefficients": {
+        "historical_frequency": -0.21572505198871625,
+        "recency_frequency": 0.18500940903927043,
+        "bayesian_frequency": -1.2417984457009121,
+        "logistic_regression": -0.4378912473523256,
+        "markov": 8.649035760430392,
+        "random_forest": 0.22661835581741055,
+        "extra_trees": 0.5914435924203914,
+        "xgboost": -3.0483952254593936,
+        "lightgbm": 1.0660881088148886,
+        "svm": 0.9389776629985584,
+        "mlp": -0.3136915280723961,
+        "lstm": 0.5656644066689845,
+        "gru": -3.150221342038774,
+        "transformer": -0.3160959298379978
+      }
+    },
+    "diversity_aware": {
+      "weights": {
+        "markov": 0.3333333333333333,
+        "svm": 0.3333333333333333,
+        "xgboost": 0.3333333333333333
+      }
+    }
+  },
+  "selected_on_validation": "stacking",
+  "note": "Validation scores of the three fitted ensembles, and all calibration slopes, are in-sample. Only the test period is an unbiased comparison."
+}
